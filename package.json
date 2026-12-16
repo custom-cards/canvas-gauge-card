@@ -16,7 +16,7 @@
   "author": "@helto4real",
   "license": "MIT",
   "devDependencies": {
-    "@babel/core": "7.21.4",
+    "@babel/core": "7.29.6",
     "@rollup/plugin-babel": "7.2.1",
     "@rollup/plugin-commonjs": "24.0.1",
     "@rollup/plugin-json": "6.0.0",
