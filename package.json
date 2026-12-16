@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "canvas-gauges": "2.1.7",
-    "home-assistant-js-websocket": "8.0.1",
+    "home-assistant-js-websocket": "9.10.0",
     "lit": "2.7.2"
   },
   "type": "module",
