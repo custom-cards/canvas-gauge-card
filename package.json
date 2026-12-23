@@ -23,7 +23,7 @@
     "@rollup/plugin-node-resolve": "16.1.0",
     "rollup": "2.79.2",
     "rollup-plugin-typescript2": "^0.37.0",
-    "typescript": "^5.0.4"
+    "typescript": "^7.1.2"
   },
   "dependencies": {
     "canvas-gauges": "2.1.7",
