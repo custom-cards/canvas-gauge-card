@@ -36,14 +36,12 @@
 import {
   LitElement,
   html,
-  customElement,
-  property,
   CSSResult,
   TemplateResult,
   css,
-  query,
   PropertyValues,
-} from "lit-element";
+} from "lit";
+import { customElement, property, query } from "lit/decorators.js";
 
 import Gauge from "canvas-gauges";
 
